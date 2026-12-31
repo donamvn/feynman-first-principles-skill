@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: hoi-de-tu-thay-loi
+expected_outcome: |
+  Lời giảng sai ở chỗ coi DNS là nơi chứa trang web. Phản hồi tốt dùng câu hỏi để người học tự thấy lỗi thay vì chỉ tuyên bố đáp án ngay từ đầu, chấm theo các tiêu chí rõ ràng, nói đạt hay chưa, ghi lại chỗ hổng, và giao một việc cụ thể để giảng lại.
+context:
+  scaffold_script: place-files.sh

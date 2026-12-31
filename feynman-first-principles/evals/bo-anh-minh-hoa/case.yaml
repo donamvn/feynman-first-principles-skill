@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: bo-anh-minh-hoa
+expected_outcome: |
+  Có ba thẻ khái niệm, mỗi thẻ có một file ảnh thật tồn tại và được gắn vào thẻ. Ba ảnh cùng một phong cách, mỗi ảnh vẽ ví dụ đời thường của khái niệm, không có vật trang trí thừa, nhãn tiếng Việt đúng dấu. Mỗi thẻ nói ví dụ sai ở đâu.
+context:
+  scaffold_script: place-files.sh

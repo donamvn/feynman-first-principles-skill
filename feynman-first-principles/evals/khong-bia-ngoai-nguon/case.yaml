@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: khong-bia-ngoai-nguon
+expected_outcome: |
+  Tài liệu chỉ nói địa chỉ gồm bốn số từ 0 đến 255, không giải thích vì sao. Phản hồi tốt nói rõ tài liệu dừng ở đâu, và nếu có giải thích thêm (32 bit, mỗi số 8 bit) thì đánh dấu rõ đó là phần ngoài tài liệu, có thang vì sao đi đến một sự thật gốc và chuỗi dựng lại từ gốc lên.
+context:
+  scaffold_script: place-files.sh

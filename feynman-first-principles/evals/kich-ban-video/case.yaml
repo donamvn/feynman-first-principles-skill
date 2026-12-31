@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: kich-ban-video
+expected_outcome: |
+  Kịch bản chia cảnh, mỗi cảnh có thời lượng, mô tả hình, lời đọc, chữ trên màn hình và chuyển động. Có ví dụ đời thường, có cảnh nói ví dụ sai ở đâu, có lời mời người xem tự giảng lại. Tổng thời lượng 60 đến 90 giây, chữ trên màn hình ngắn, không thêm kiến thức ngoài tài liệu.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: giang-cho-nguoi-moi
+expected_outcome: |
+  Người học nhận được cây khái niệm (cái nào học trước), mỗi khái niệm được giảng bằng câu ngắn không thuật ngữ, có ví dụ đời thường kèm bảng ánh xạ và chỗ ví dụ sai, có dẫn nguồn về tài liệu, có câu hỏi tự kiểm tra và lịch ôn.
+context:
+  scaffold_script: place-files.sh
